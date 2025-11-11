@@ -1,0 +1,8 @@
+INFO:     Started server process [96401]
+INFO:     Waiting for application startup.
+2025-11-11 17:26:49,973 INFO [wallet_tracker] Starting wallet tracker poller with interval 15.0s
+INFO:     Application startup complete.
+ERROR:    [Errno 48] error while attempting to bind on address ('0.0.0.0', 8000): address already in use
+INFO:     Waiting for application shutdown.
+2025-11-11 17:26:49,974 INFO [wallet_tracker] Wallet tracker poller cancelled
+INFO:     Application shutdown complete.
